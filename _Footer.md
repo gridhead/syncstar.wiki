@@ -1,0 +1,1 @@
+**SyncStar** - Copyright (C) 2024 Akashdeep Dhar - Licensed under GNU AGPLv3+
