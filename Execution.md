@@ -74,20 +74,23 @@
     $ sudo systemctl status redis.service
     ```
 
-2.  Start the endppint service unit and check the status of the service.
+2.  Ensure that the `ss-endpoint` unit file is properly configured before starting the service.
     ```
-    $ sudo systemctl start ss-endpoint.service
+    $ sudo nano /etc/systemd/system/ss-endpoint.service
     ```
     ```
-    $ sudo systemctl status ss-endpoint.service
+    $ sudo systemctl enable --now ss-endpoint.service
     ```
 
-3.  Start the worker service unit and check the status of the service.
+3.  Ensure that the `ss-worker` unit file is properly configured before starting the service.
     ```
-    $ sudo systemctl start ss-worker.service
+    $ sudo nano /etc/systemd/system/ss-worker.service
     ```
     ```
-    $ sudo systemctl status ss-worker.service
+    $ sudo systemctl enable --now ss-worker.service
     ```
 
 4.  Visit the homepage of the endpoint service using the browser of your choice to get started with using SyncStar.
+    ```
+    https://localhost:8080
+    ```
