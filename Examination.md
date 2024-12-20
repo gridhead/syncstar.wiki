@@ -1,4 +1,4 @@
-### For development
+## For development
 
 The available tests for the project can be found in the [test directory](https://github.com/gridhead/syncstar/tree/main/test).
 
@@ -12,6 +12,6 @@ The available tests for the project can be found in the [test directory](https:/
     (venv) $ tox
     ```
 
-### For consumption
+## For consumption
 
 The available tests for the project are not included in the installable package.
