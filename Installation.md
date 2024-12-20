@@ -1,4 +1,4 @@
-### For development
+## For development
 
 1.  Install the supported version of project dependencies on your Fedora Linux installation.
     ```
@@ -40,9 +40,9 @@
     $ npm install
     ```
 
-### For consumption
+## For consumption
 
-#### From repositories
+### From repositories
 
 This method of installation is **slightly recommended**, but it can only work on Fedora Linux installations.
 
@@ -70,7 +70,7 @@ This method of installation is **slightly recommended**, but it can only work on
     $ sudo wget https://raw.githubusercontent.com/gridhead/syncstar/main/syncstar/system/worker.service -O /etc/systemd/system/ss-worker.service
     ```
 
-4.  Enable and start the service units for the endpoint service and worker service of SyncStar.
+4.  Enable and start the service units for endpoint service and worker service of SyncStar.
     ```
     $ sudo systemctl enable --now ss-endpoint.service
     ```
@@ -78,7 +78,7 @@ This method of installation is **slightly recommended**, but it can only work on
     $ sudo systemctl enable --now ss-worker.service
     ```
 
-#### From PyPI
+### From PyPI
 
 This method of installation is **slightly discouraged**, but it can work on most GNU/Linux distributions.
 
@@ -106,7 +106,7 @@ This method of installation is **slightly discouraged**, but it can work on most
     $ sudo wget https://raw.githubusercontent.com/gridhead/syncstar/main/syncstar/system/worker.service -O /etc/systemd/system/ss-worker.service
     ```
 
-4.  Enable and start the service units for the endpoint service and worker services.
+4.  Enable and start the service units for endpoint service and worker service of SyncStar.
     ```
     $ sudo systemctl enable --now ss-endpoint.service
     ```
