@@ -22,10 +22,27 @@
     $ export SYNCSTAR_ISOSYAML=/etc/syncstar/images.yml
     ```
 
-4.  Enable the Redis service unit and check the status of the service.
+4.  Place the username and password for the service authentication purposes in the environment variables while you are at it.
+    ```
+    $ export SYNCSTAR_USERNAME=username
+    ```
+    ```
+    $ export SYNCSTAR_PASSWORD=password
+    ```
+
+5.  Place one or multiple resource sources to collect feed entries from to exhibit on the frontend in the environment variables.
+    ```
+    $ export SYNCSTAR_FEED_FEDORA_ONE=https://fedoramagazine.org/feed
+    ```
+    ```
+    $ export SYNCSTAR_FEED_FEDORA_TWO=https://communityblog.fedoraproject.org/feed
+    ```
+
+6.  Enable and start the Redis service unit for the worker service of SyncStar to exchange tasks during the service runtime.
     ```
     $ sudo systemctl enable redis.service
     ```
     ```
-    $ sudo systemctl status redis.service
+    $ sudo systemctl start redis.service
     ```
+
