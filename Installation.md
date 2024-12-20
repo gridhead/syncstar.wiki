@@ -70,23 +70,13 @@ This method of installation is **slightly recommended**, but it can only work on
     $ sudo wget https://raw.githubusercontent.com/gridhead/syncstar/main/syncstar/system/worker.service -O /etc/systemd/system/ss-worker.service
     ```
 
-4.  Enable and start the service units for the Redis service required by the worker service.
-    ```
-    $ sudo systemctl enable redis.service
-    ```
-    ```
-    $ sudo systemctl start redis.service
-    ```
-
-5.  Enable and start the service unis for the endpoint service and worker service of SyncStar.
+4.  Enable and start the service unis for the endpoint service and worker service of SyncStar.
     ```
     $ sudo systemctl enable --now ss-endpoint.service
     ```
     ```
     $ sudo systemctl enable --now ss-worker.service
     ```
-
-6.  Follow the instructions on the [Initialization](https://github.com/gridhead/syncstar/wiki/Initialization) section to setup the images archives.
 
 #### From PyPI
 
@@ -108,15 +98,7 @@ This method of installation is **slightly discouraged**, but it can work on most
     # pip3 install syncstar
     ```
 
-3.  Enable and start the service units for the Redis service required by the worker service.
-    ```
-    $ sudo systemctl enable redis.service
-    ```
-    ```
-    $ sudo systemctl start redis.service
-    ```
-
-4.  Configure the service unit files for the endpoint service and worker service in the system services directory.
+3.  Configure the service unit files for the endpoint service and worker service in the system services directory.
     ```
     $ sudo wget https://raw.githubusercontent.com/gridhead/syncstar/main/syncstar/system/endpoint.service -O /etc/systemd/system/ss-endpoint.service
     ```
@@ -124,12 +106,10 @@ This method of installation is **slightly discouraged**, but it can work on most
     $ sudo wget https://raw.githubusercontent.com/gridhead/syncstar/main/syncstar/system/worker.service -O /etc/systemd/system/ss-worker.service
     ```
 
-5.  Enable and start the service unis for the endpoint service and worker services.
+4.  Enable and start the service unis for the endpoint service and worker services.
     ```
     $ sudo systemctl enable --now ss-endpoint.service
     ```
     ```
     $ sudo systemctl enable --now ss-worker.service
     ```
-
-6.  Follow the instructions on the [Initialization](https://github.com/gridhead/syncstar/wiki/Initialization) section to setup the images archives.
