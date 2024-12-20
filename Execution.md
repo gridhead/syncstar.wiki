@@ -1,4 +1,4 @@
-### For development
+## For development
 
 1.  Enable and start the Redis service unit for the worker service of SyncStar to exchange tasks during the service runtime.
     ```
@@ -67,7 +67,7 @@
     https://localhost:8080
     ```
 
-### For consumption
+## For consumption
 
 1.  Ensure that the Redis service unit is active and check the status of the service.
     ```
